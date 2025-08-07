@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [fulllogin]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="validUserSignIn2(failed)">
+    <classes>
+      <class name="TestNG.AppTestWithDataProvider">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="signin" invocation-numbers="0"/>
+          <include name="ValidateHomePage"/>
+          <include name="closeBroswer"/>
+        </methods>
+      </class> <!-- TestNG.AppTestWithDataProvider -->
+    </classes>
+  </test> <!-- validUserSignIn2(failed) -->
+</suite> <!-- Failed suite [fulllogin] -->
